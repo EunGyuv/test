@@ -1,0 +1,6 @@
+Invoking command in '/home/team3/turtlebot3_ws/build/coin_d4_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/coin_d4_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/coin_d4_driver
+Invoked command in '/home/team3/turtlebot3_ws/build/coin_d4_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/coin_d4_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/coin_d4_driver
+Invoking command in '/home/team3/turtlebot3_ws/build/coin_d4_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/coin_d4_driver -- -j4 -l4
+Invoked command in '/home/team3/turtlebot3_ws/build/coin_d4_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/coin_d4_driver -- -j4 -l4
+Invoking command in '/home/team3/turtlebot3_ws/build/coin_d4_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/coin_d4_driver
+Invoked command in '/home/team3/turtlebot3_ws/build/coin_d4_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/coin_d4_driver

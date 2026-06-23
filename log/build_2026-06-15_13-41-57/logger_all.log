@@ -1,0 +1,635 @@
+[0.549s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--parallel-workers', '1']
+[0.550s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=1, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff9bde7f70>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff9bf30fa0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff9bf30fa0>>, mixin_verb=('build',))
+[1.336s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.336s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.336s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.337s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/team3/turtlebot3_ws'
+[1.338s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.338s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.338s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.339s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.339s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.339s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.339s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.339s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.340s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.410s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.411s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.411s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.411s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.412s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.412s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.412s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.413s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.413s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.413s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.414s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.414s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.414s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.414s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.414s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.414s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.415s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.416s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.416s] Level 1:colcon.colcon_core.package_identification:_identify(src/coin_d4_driver) by extensions ['ignore', 'ignore_ament_install']
+[1.416s] Level 1:colcon.colcon_core.package_identification:_identify(src/coin_d4_driver) by extension 'ignore'
+[1.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/coin_d4_driver) by extension 'ignore_ament_install'
+[1.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/coin_d4_driver) by extensions ['colcon_pkg']
+[1.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/coin_d4_driver) by extension 'colcon_pkg'
+[1.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/coin_d4_driver) by extensions ['colcon_meta']
+[1.417s] Level 1:colcon.colcon_core.package_identification:_identify(src/coin_d4_driver) by extension 'colcon_meta'
+[1.418s] Level 1:colcon.colcon_core.package_identification:_identify(src/coin_d4_driver) by extensions ['ros']
+[1.418s] Level 1:colcon.colcon_core.package_identification:_identify(src/coin_d4_driver) by extension 'ros'
+[1.430s] DEBUG:colcon.colcon_core.package_identification:Package 'src/coin_d4_driver' with type 'ros.ament_cmake' and name 'coin_d4_driver'
+[1.431s] Level 1:colcon.colcon_core.package_identification:_identify(src/ld08_driver) by extensions ['ignore', 'ignore_ament_install']
+[1.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/ld08_driver) by extension 'ignore'
+[1.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/ld08_driver) by extension 'ignore_ament_install'
+[1.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/ld08_driver) by extensions ['colcon_pkg']
+[1.432s] Level 1:colcon.colcon_core.package_identification:_identify(src/ld08_driver) by extension 'colcon_pkg'
+[1.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/ld08_driver) by extensions ['colcon_meta']
+[1.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/ld08_driver) by extension 'colcon_meta'
+[1.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/ld08_driver) by extensions ['ros']
+[1.433s] Level 1:colcon.colcon_core.package_identification:_identify(src/ld08_driver) by extension 'ros'
+[1.440s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ld08_driver' with type 'ros.ament_cmake' and name 'ld08_driver'
+[1.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extensions ['ignore', 'ignore_ament_install']
+[1.441s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extension 'ignore'
+[1.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extension 'ignore_ament_install'
+[1.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extensions ['colcon_pkg']
+[1.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extension 'colcon_pkg'
+[1.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extensions ['colcon_meta']
+[1.442s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extension 'colcon_meta'
+[1.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extensions ['ros']
+[1.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extension 'ros'
+[1.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extensions ['cmake', 'python']
+[1.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extension 'cmake'
+[1.443s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extension 'python'
+[1.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extensions ['python_setup_py']
+[1.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3) by extension 'python_setup_py'
+[1.444s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extensions ['ignore', 'ignore_ament_install']
+[1.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extension 'ignore'
+[1.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extension 'ignore_ament_install'
+[1.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extensions ['colcon_pkg']
+[1.445s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extension 'colcon_pkg'
+[1.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extensions ['colcon_meta']
+[1.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extension 'colcon_meta'
+[1.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extensions ['ros']
+[1.446s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extension 'ros'
+[1.447s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extensions ['cmake', 'python']
+[1.447s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extension 'cmake'
+[1.447s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extension 'python'
+[1.447s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extensions ['python_setup_py']
+[1.447s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker) by extension 'python_setup_py'
+[1.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extensions ['ignore', 'ignore_ament_install']
+[1.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extension 'ignore'
+[1.448s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extension 'ignore_ament_install'
+[1.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extensions ['colcon_pkg']
+[1.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extension 'colcon_pkg'
+[1.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extensions ['colcon_meta']
+[1.449s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extension 'colcon_meta'
+[1.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extensions ['ros']
+[1.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extension 'ros'
+[1.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extensions ['cmake', 'python']
+[1.450s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extension 'cmake'
+[1.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extension 'python'
+[1.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extensions ['python_setup_py']
+[1.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/humble) by extension 'python_setup_py'
+[1.451s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extensions ['ignore', 'ignore_ament_install']
+[1.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extension 'ignore'
+[1.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extension 'ignore_ament_install'
+[1.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extensions ['colcon_pkg']
+[1.452s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extension 'colcon_pkg'
+[1.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extensions ['colcon_meta']
+[1.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extension 'colcon_meta'
+[1.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extensions ['ros']
+[1.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extension 'ros'
+[1.453s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extensions ['cmake', 'python']
+[1.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extension 'cmake'
+[1.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extension 'python'
+[1.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extensions ['python_setup_py']
+[1.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/docker/jazzy) by extension 'python_setup_py'
+[1.454s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3) by extensions ['ignore', 'ignore_ament_install']
+[1.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3) by extension 'ignore'
+[1.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3) by extension 'ignore_ament_install'
+[1.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3) by extensions ['colcon_pkg']
+[1.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3) by extension 'colcon_pkg'
+[1.455s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3) by extensions ['colcon_meta']
+[1.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3) by extension 'colcon_meta'
+[1.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3) by extensions ['ros']
+[1.456s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3) by extension 'ros'
+[1.461s] DEBUG:colcon.colcon_core.package_identification:Package 'src/turtlebot3/turtlebot3' with type 'ros.ament_cmake' and name 'turtlebot3'
+[1.462s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_bringup) by extensions ['ignore', 'ignore_ament_install']
+[1.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_bringup) by extension 'ignore'
+[1.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_bringup) by extension 'ignore_ament_install'
+[1.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_bringup) by extensions ['colcon_pkg']
+[1.463s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_bringup) by extension 'colcon_pkg'
+[1.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_bringup) by extensions ['colcon_meta']
+[1.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_bringup) by extension 'colcon_meta'
+[1.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_bringup) by extensions ['ros']
+[1.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_bringup) by extension 'ros'
+[1.468s] DEBUG:colcon.colcon_core.package_identification:Package 'src/turtlebot3/turtlebot3_bringup' with type 'ros.ament_cmake' and name 'turtlebot3_bringup'
+[1.468s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_description) by extensions ['ignore', 'ignore_ament_install']
+[1.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_description) by extension 'ignore'
+[1.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_description) by extension 'ignore_ament_install'
+[1.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_description) by extensions ['colcon_pkg']
+[1.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_description) by extension 'colcon_pkg'
+[1.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_description) by extensions ['colcon_meta']
+[1.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_description) by extension 'colcon_meta'
+[1.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_description) by extensions ['ros']
+[1.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_description) by extension 'ros'
+[1.474s] DEBUG:colcon.colcon_core.package_identification:Package 'src/turtlebot3/turtlebot3_description' with type 'ros.ament_cmake' and name 'turtlebot3_description'
+[1.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_example) by extensions ['ignore', 'ignore_ament_install']
+[1.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_example) by extension 'ignore'
+[1.475s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_example) by extension 'ignore_ament_install'
+[1.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_example) by extensions ['colcon_pkg']
+[1.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_example) by extension 'colcon_pkg'
+[1.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_example) by extensions ['colcon_meta']
+[1.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_example) by extension 'colcon_meta'
+[1.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_example) by extensions ['ros']
+[1.476s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_example) by extension 'ros'
+[1.484s] DEBUG:colcon.colcon_core.package_identification:Package 'src/turtlebot3/turtlebot3_example' with type 'ros.ament_python' and name 'turtlebot3_example'
+[1.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_node) by extensions ['ignore', 'ignore_ament_install']
+[1.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_node) by extension 'ignore'
+[1.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_node) by extension 'ignore_ament_install'
+[1.485s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_node) by extensions ['colcon_pkg']
+[1.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_node) by extension 'colcon_pkg'
+[1.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_node) by extensions ['colcon_meta']
+[1.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_node) by extension 'colcon_meta'
+[1.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_node) by extensions ['ros']
+[1.486s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_node) by extension 'ros'
+[1.495s] DEBUG:colcon.colcon_core.package_identification:Package 'src/turtlebot3/turtlebot3_node' with type 'ros.ament_cmake' and name 'turtlebot3_node'
+[1.496s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_teleop) by extensions ['ignore', 'ignore_ament_install']
+[1.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_teleop) by extension 'ignore'
+[1.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_teleop) by extension 'ignore_ament_install'
+[1.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_teleop) by extensions ['colcon_pkg']
+[1.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_teleop) by extension 'colcon_pkg'
+[1.497s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_teleop) by extensions ['colcon_meta']
+[1.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_teleop) by extension 'colcon_meta'
+[1.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_teleop) by extensions ['ros']
+[1.498s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtlebot3/turtlebot3_teleop) by extension 'ros'
+[1.503s] DEBUG:colcon.colcon_core.package_identification:Package 'src/turtlebot3/turtlebot3_teleop' with type 'ros.ament_python' and name 'turtlebot3_teleop'
+[1.503s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.503s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.606s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.619s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 188 installed packages in /opt/ros/humble
+[1.623s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.770s] Level 5:colcon.colcon_core.verb:set package 'coin_d4_driver' build argument 'cmake_args' from command line to 'None'
+[1.770s] Level 5:colcon.colcon_core.verb:set package 'coin_d4_driver' build argument 'cmake_target' from command line to 'None'
+[1.770s] Level 5:colcon.colcon_core.verb:set package 'coin_d4_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.770s] Level 5:colcon.colcon_core.verb:set package 'coin_d4_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[1.770s] Level 5:colcon.colcon_core.verb:set package 'coin_d4_driver' build argument 'cmake_clean_first' from command line to 'False'
+[1.770s] Level 5:colcon.colcon_core.verb:set package 'coin_d4_driver' build argument 'cmake_force_configure' from command line to 'False'
+[1.770s] Level 5:colcon.colcon_core.verb:set package 'coin_d4_driver' build argument 'ament_cmake_args' from command line to 'None'
+[1.770s] Level 5:colcon.colcon_core.verb:set package 'coin_d4_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[1.771s] Level 5:colcon.colcon_core.verb:set package 'coin_d4_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.771s] DEBUG:colcon.colcon_core.verb:Building package 'coin_d4_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/team3/turtlebot3_ws/build/coin_d4_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/team3/turtlebot3_ws/install/coin_d4_driver', 'merge_install': False, 'path': '/home/team3/turtlebot3_ws/src/coin_d4_driver', 'symlink_install': True, 'test_result_base': None}
+[1.772s] Level 5:colcon.colcon_core.verb:set package 'ld08_driver' build argument 'cmake_args' from command line to 'None'
+[1.772s] Level 5:colcon.colcon_core.verb:set package 'ld08_driver' build argument 'cmake_target' from command line to 'None'
+[1.772s] Level 5:colcon.colcon_core.verb:set package 'ld08_driver' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.772s] Level 5:colcon.colcon_core.verb:set package 'ld08_driver' build argument 'cmake_clean_cache' from command line to 'False'
+[1.773s] Level 5:colcon.colcon_core.verb:set package 'ld08_driver' build argument 'cmake_clean_first' from command line to 'False'
+[1.773s] Level 5:colcon.colcon_core.verb:set package 'ld08_driver' build argument 'cmake_force_configure' from command line to 'False'
+[1.773s] Level 5:colcon.colcon_core.verb:set package 'ld08_driver' build argument 'ament_cmake_args' from command line to 'None'
+[1.773s] Level 5:colcon.colcon_core.verb:set package 'ld08_driver' build argument 'catkin_cmake_args' from command line to 'None'
+[1.773s] Level 5:colcon.colcon_core.verb:set package 'ld08_driver' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.773s] DEBUG:colcon.colcon_core.verb:Building package 'ld08_driver' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/team3/turtlebot3_ws/build/ld08_driver', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/team3/turtlebot3_ws/install/ld08_driver', 'merge_install': False, 'path': '/home/team3/turtlebot3_ws/src/ld08_driver', 'symlink_install': True, 'test_result_base': None}
+[1.774s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_description' build argument 'cmake_args' from command line to 'None'
+[1.775s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_description' build argument 'cmake_target' from command line to 'None'
+[1.775s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.775s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_description' build argument 'cmake_clean_cache' from command line to 'False'
+[1.775s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_description' build argument 'cmake_clean_first' from command line to 'False'
+[1.775s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_description' build argument 'cmake_force_configure' from command line to 'False'
+[1.775s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_description' build argument 'ament_cmake_args' from command line to 'None'
+[1.775s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_description' build argument 'catkin_cmake_args' from command line to 'None'
+[1.775s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.775s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot3_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/team3/turtlebot3_ws/build/turtlebot3_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/team3/turtlebot3_ws/install/turtlebot3_description', 'merge_install': False, 'path': '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_description', 'symlink_install': True, 'test_result_base': None}
+[1.777s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_example' build argument 'cmake_args' from command line to 'None'
+[1.777s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_example' build argument 'cmake_target' from command line to 'None'
+[1.777s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_example' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.777s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_example' build argument 'cmake_clean_cache' from command line to 'False'
+[1.777s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_example' build argument 'cmake_clean_first' from command line to 'False'
+[1.777s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_example' build argument 'cmake_force_configure' from command line to 'False'
+[1.777s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_example' build argument 'ament_cmake_args' from command line to 'None'
+[1.777s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_example' build argument 'catkin_cmake_args' from command line to 'None'
+[1.778s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_example' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.778s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot3_example' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/team3/turtlebot3_ws/build/turtlebot3_example', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/team3/turtlebot3_ws/install/turtlebot3_example', 'merge_install': False, 'path': '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_example', 'symlink_install': True, 'test_result_base': None}
+[1.779s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_node' build argument 'cmake_args' from command line to 'None'
+[1.779s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_node' build argument 'cmake_target' from command line to 'None'
+[1.779s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_node' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.779s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_node' build argument 'cmake_clean_cache' from command line to 'False'
+[1.779s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_node' build argument 'cmake_clean_first' from command line to 'False'
+[1.780s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_node' build argument 'cmake_force_configure' from command line to 'False'
+[1.780s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_node' build argument 'ament_cmake_args' from command line to 'None'
+[1.780s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_node' build argument 'catkin_cmake_args' from command line to 'None'
+[1.780s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_node' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.780s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot3_node' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/team3/turtlebot3_ws/build/turtlebot3_node', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/team3/turtlebot3_ws/install/turtlebot3_node', 'merge_install': False, 'path': '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_node', 'symlink_install': True, 'test_result_base': None}
+[1.781s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_teleop' build argument 'cmake_args' from command line to 'None'
+[1.781s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_teleop' build argument 'cmake_target' from command line to 'None'
+[1.782s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_teleop' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.782s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_teleop' build argument 'cmake_clean_cache' from command line to 'False'
+[1.782s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_teleop' build argument 'cmake_clean_first' from command line to 'False'
+[1.782s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_teleop' build argument 'cmake_force_configure' from command line to 'False'
+[1.782s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_teleop' build argument 'ament_cmake_args' from command line to 'None'
+[1.782s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_teleop' build argument 'catkin_cmake_args' from command line to 'None'
+[1.782s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_teleop' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.782s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot3_teleop' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/team3/turtlebot3_ws/build/turtlebot3_teleop', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/team3/turtlebot3_ws/install/turtlebot3_teleop', 'merge_install': False, 'path': '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_teleop', 'symlink_install': True, 'test_result_base': None}
+[1.784s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_bringup' build argument 'cmake_args' from command line to 'None'
+[1.784s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_bringup' build argument 'cmake_target' from command line to 'None'
+[1.784s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.784s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[1.784s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[1.784s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[1.784s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[1.784s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[1.784s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.785s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot3_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/team3/turtlebot3_ws/build/turtlebot3_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/team3/turtlebot3_ws/install/turtlebot3_bringup', 'merge_install': False, 'path': '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_bringup', 'symlink_install': True, 'test_result_base': None}
+[1.786s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3' build argument 'cmake_args' from command line to 'None'
+[1.786s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3' build argument 'cmake_target' from command line to 'None'
+[1.786s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.786s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3' build argument 'cmake_clean_cache' from command line to 'False'
+[1.786s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3' build argument 'cmake_clean_first' from command line to 'False'
+[1.787s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3' build argument 'cmake_force_configure' from command line to 'False'
+[1.787s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3' build argument 'ament_cmake_args' from command line to 'None'
+[1.787s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3' build argument 'catkin_cmake_args' from command line to 'None'
+[1.787s] Level 5:colcon.colcon_core.verb:set package 'turtlebot3' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.787s] DEBUG:colcon.colcon_core.verb:Building package 'turtlebot3' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/team3/turtlebot3_ws/build/turtlebot3', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/team3/turtlebot3_ws/install/turtlebot3', 'merge_install': False, 'path': '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3', 'symlink_install': True, 'test_result_base': None}
+[1.787s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.790s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.791s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_description' with build type 'ament_cmake'
+[1.792s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_description'
+[1.801s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.802s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.802s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.831s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/turtlebot3_description
+[5.030s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/turtlebot3_description
+[5.039s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/turtlebot3_description -- -j4 -l4
+[5.172s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/turtlebot3_description -- -j4 -l4
+[5.212s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/turtlebot3_description
+[6.140s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot3_description)
+[6.141s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/turtlebot3_description
+[6.154s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_description' for CMake module files
+[6.157s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_description' for CMake config files
+[6.159s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3_description', 'cmake_prefix_path')
+[6.160s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/hook/cmake_prefix_path.ps1'
+[6.163s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/hook/cmake_prefix_path.dsv'
+[6.165s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/hook/cmake_prefix_path.sh'
+[6.168s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_description/bin'
+[6.169s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_description/lib/pkgconfig/turtlebot3_description.pc'
+[6.169s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_description/lib/python3.10/site-packages'
+[6.171s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_description/bin'
+[6.172s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/package.ps1'
+[6.176s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/package.dsv'
+[6.178s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/package.sh'
+[6.181s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/package.bash'
+[6.185s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/package.zsh'
+[6.187s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/turtlebot3_description/share/colcon-core/packages/turtlebot3_description)
+[6.190s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot3_description)
+[6.191s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_description' for CMake module files
+[6.193s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_description' for CMake config files
+[6.196s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3_description', 'cmake_prefix_path')
+[6.196s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/hook/cmake_prefix_path.ps1'
+[6.198s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/hook/cmake_prefix_path.dsv'
+[6.200s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/hook/cmake_prefix_path.sh'
+[6.203s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_description/bin'
+[6.203s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_description/lib/pkgconfig/turtlebot3_description.pc'
+[6.204s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_description/lib/python3.10/site-packages'
+[6.205s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_description/bin'
+[6.206s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/package.ps1'
+[6.209s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/package.dsv'
+[6.211s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/package.sh'
+[6.214s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/package.bash'
+[6.216s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_description/share/turtlebot3_description/package.zsh'
+[6.218s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/turtlebot3_description/share/colcon-core/packages/turtlebot3_description)
+[6.220s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_node' with build type 'ament_cmake'
+[6.220s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_node'
+[6.221s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.222s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.251s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_node': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_node -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/turtlebot3_node
+[12.203s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_node' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_node -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/turtlebot3_node
+[12.211s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_node': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/turtlebot3_node -- -j4 -l4
+[145.766s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_node' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/turtlebot3_node -- -j4 -l4
+[145.779s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_node': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/turtlebot3_node
+[146.448s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot3_node)
+[146.450s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node' for CMake module files
+[146.452s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_node' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/turtlebot3_node
+[146.455s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node' for CMake config files
+[146.457s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3_node', 'cmake_prefix_path')
+[146.458s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/hook/cmake_prefix_path.ps1'
+[146.461s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/hook/cmake_prefix_path.dsv'
+[146.463s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/hook/cmake_prefix_path.sh'
+[146.466s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node/lib'
+[146.467s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node/bin'
+[146.467s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node/lib/pkgconfig/turtlebot3_node.pc'
+[146.468s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node/lib/python3.10/site-packages'
+[146.470s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node/bin'
+[146.471s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/package.ps1'
+[146.473s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/package.dsv'
+[146.475s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/package.sh'
+[146.477s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/package.bash'
+[146.478s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/package.zsh'
+[146.480s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/turtlebot3_node/share/colcon-core/packages/turtlebot3_node)
+[146.482s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot3_node)
+[146.483s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node' for CMake module files
+[146.486s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node' for CMake config files
+[146.488s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3_node', 'cmake_prefix_path')
+[146.488s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/hook/cmake_prefix_path.ps1'
+[146.491s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/hook/cmake_prefix_path.dsv'
+[146.492s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/hook/cmake_prefix_path.sh'
+[146.495s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node/lib'
+[146.495s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node/bin'
+[146.495s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node/lib/pkgconfig/turtlebot3_node.pc'
+[146.496s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node/lib/python3.10/site-packages'
+[146.498s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_node/bin'
+[146.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/package.ps1'
+[146.502s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/package.dsv'
+[146.504s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/package.sh'
+[146.506s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/package.bash'
+[146.508s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_node/share/turtlebot3_node/package.zsh'
+[146.510s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/turtlebot3_node/share/colcon-core/packages/turtlebot3_node)
+[146.511s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_example' with build type 'ament_python'
+[146.512s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3_example', 'ament_prefix_path')
+[146.513s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_example/share/turtlebot3_example/hook/ament_prefix_path.ps1'
+[146.516s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_example/share/turtlebot3_example/hook/ament_prefix_path.dsv'
+[146.518s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_example/share/turtlebot3_example/hook/ament_prefix_path.sh'
+[146.520s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[146.521s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[148.776s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_example'
+[148.777s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[148.778s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[150.759s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_example': PYTHONPATH=/home/team3/turtlebot3_ws/build/turtlebot3_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/team3/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/team3/turtlebot3_ws/build/turtlebot3_example/build --no-deps symlink_data
+[152.515s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3_example', 'pythonpath_develop')
+[152.516s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/build/turtlebot3_example/share/turtlebot3_example/hook/pythonpath_develop.ps1'
+[152.517s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_example' returned '0': PYTHONPATH=/home/team3/turtlebot3_ws/build/turtlebot3_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/team3/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/team3/turtlebot3_ws/build/turtlebot3_example/build --no-deps symlink_data
+[152.519s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/build/turtlebot3_example/share/turtlebot3_example/hook/pythonpath_develop.dsv'
+[152.521s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/build/turtlebot3_example/share/turtlebot3_example/hook/pythonpath_develop.sh'
+[152.523s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_example' for CMake module files
+[152.526s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_example' for CMake config files
+[152.529s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_example/lib'
+[152.529s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_example/bin'
+[152.530s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_example/lib/pkgconfig/turtlebot3_example.pc'
+[152.531s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages'
+[152.531s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3_example', 'pythonpath')
+[152.532s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_example/share/turtlebot3_example/hook/pythonpath.ps1'
+[152.534s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_example/share/turtlebot3_example/hook/pythonpath.dsv'
+[152.535s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_example/share/turtlebot3_example/hook/pythonpath.sh'
+[152.538s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_example/bin'
+[152.538s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot3_example)
+[152.540s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_example/share/turtlebot3_example/package.ps1'
+[152.543s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_example/share/turtlebot3_example/package.dsv'
+[152.545s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_example/share/turtlebot3_example/package.sh'
+[152.547s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_example/share/turtlebot3_example/package.bash'
+[152.548s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_example/share/turtlebot3_example/package.zsh'
+[152.550s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/turtlebot3_example/share/colcon-core/packages/turtlebot3_example)
+[152.555s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_teleop' with build type 'ament_python'
+[152.556s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3_teleop', 'ament_prefix_path')
+[152.557s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop/hook/ament_prefix_path.ps1'
+[152.561s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop/hook/ament_prefix_path.dsv'
+[152.562s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop/hook/ament_prefix_path.sh'
+[152.565s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[152.565s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[153.596s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_teleop'
+[153.597s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[153.597s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[155.013s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_teleop': PYTHONPATH=/home/team3/turtlebot3_ws/build/turtlebot3_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/team3/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/team3/turtlebot3_ws/build/turtlebot3_teleop/build --no-deps symlink_data
+[156.721s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3_teleop', 'pythonpath_develop')
+[156.722s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/build/turtlebot3_teleop/share/turtlebot3_teleop/hook/pythonpath_develop.ps1'
+[156.723s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_teleop' returned '0': PYTHONPATH=/home/team3/turtlebot3_ws/build/turtlebot3_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/team3/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/team3/turtlebot3_ws/build/turtlebot3_teleop/build --no-deps symlink_data
+[156.725s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/build/turtlebot3_teleop/share/turtlebot3_teleop/hook/pythonpath_develop.dsv'
+[156.726s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/build/turtlebot3_teleop/share/turtlebot3_teleop/hook/pythonpath_develop.sh'
+[156.728s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_teleop' for CMake module files
+[156.730s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_teleop' for CMake config files
+[156.733s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/lib'
+[156.734s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/bin'
+[156.734s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/lib/pkgconfig/turtlebot3_teleop.pc'
+[156.735s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages'
+[156.735s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3_teleop', 'pythonpath')
+[156.736s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop/hook/pythonpath.ps1'
+[156.738s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop/hook/pythonpath.dsv'
+[156.740s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop/hook/pythonpath.sh'
+[156.743s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/bin'
+[156.743s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot3_teleop)
+[156.745s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop/package.ps1'
+[156.748s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop/package.dsv'
+[156.750s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop/package.sh'
+[156.752s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop/package.bash'
+[156.753s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_teleop/share/turtlebot3_teleop/package.zsh'
+[156.755s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/turtlebot3_teleop/share/colcon-core/packages/turtlebot3_teleop)
+[156.756s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_bringup' with build type 'ament_cmake'
+[156.757s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_bringup'
+[156.758s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[156.758s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[156.806s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_bringup': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/turtlebot3_bringup
+[160.428s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_bringup' returned '0': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/turtlebot3_bringup
+[160.437s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_bringup': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/turtlebot3_bringup -- -j4 -l4
+[160.572s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_bringup' returned '0': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/turtlebot3_bringup -- -j4 -l4
+[160.581s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_bringup': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/turtlebot3_bringup
+[161.438s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot3_bringup)
+[161.440s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_bringup' for CMake module files
+[161.441s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_bringup' returned '0': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/turtlebot3_bringup
+[161.444s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_bringup' for CMake config files
+[161.446s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3_bringup', 'cmake_prefix_path')
+[161.447s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/hook/cmake_prefix_path.ps1'
+[161.449s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/hook/cmake_prefix_path.dsv'
+[161.450s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/hook/cmake_prefix_path.sh'
+[161.453s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/bin'
+[161.453s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/lib/pkgconfig/turtlebot3_bringup.pc'
+[161.454s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/lib/python3.10/site-packages'
+[161.455s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/bin'
+[161.456s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/package.ps1'
+[161.459s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/package.dsv'
+[161.461s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/package.sh'
+[161.463s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/package.bash'
+[161.464s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/package.zsh'
+[161.466s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/colcon-core/packages/turtlebot3_bringup)
+[161.468s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot3_bringup)
+[161.469s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_bringup' for CMake module files
+[161.472s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_bringup' for CMake config files
+[161.473s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3_bringup', 'cmake_prefix_path')
+[161.474s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/hook/cmake_prefix_path.ps1'
+[161.476s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/hook/cmake_prefix_path.dsv'
+[161.478s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/hook/cmake_prefix_path.sh'
+[161.480s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/bin'
+[161.481s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/lib/pkgconfig/turtlebot3_bringup.pc'
+[161.482s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/lib/python3.10/site-packages'
+[161.483s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/bin'
+[161.484s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/package.ps1'
+[161.487s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/package.dsv'
+[161.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/package.sh'
+[161.492s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/package.bash'
+[161.494s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/package.zsh'
+[161.496s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/colcon-core/packages/turtlebot3_bringup)
+[161.497s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/team3/turtlebot3_ws/src/coin_d4_driver' with build type 'ament_cmake'
+[161.498s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/team3/turtlebot3_ws/src/coin_d4_driver'
+[161.499s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[161.499s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[161.531s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/coin_d4_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/coin_d4_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/coin_d4_driver
+[167.580s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/coin_d4_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/coin_d4_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/coin_d4_driver
+[167.588s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/coin_d4_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/coin_d4_driver -- -j4 -l4
+[208.566s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/coin_d4_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/coin_d4_driver -- -j4 -l4
+[208.577s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/coin_d4_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/coin_d4_driver
+[209.806s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(coin_d4_driver)
+[209.807s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver' for CMake module files
+[209.809s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/coin_d4_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/coin_d4_driver
+[209.811s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver' for CMake config files
+[209.813s] Level 1:colcon.colcon_core.shell:create_environment_hook('coin_d4_driver', 'cmake_prefix_path')
+[209.814s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/hook/cmake_prefix_path.ps1'
+[209.816s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/hook/cmake_prefix_path.dsv'
+[209.817s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/hook/cmake_prefix_path.sh'
+[209.820s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver/lib'
+[209.820s] Level 1:colcon.colcon_core.shell:create_environment_hook('coin_d4_driver', 'ld_library_path_lib')
+[209.821s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/hook/ld_library_path_lib.ps1'
+[209.823s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/hook/ld_library_path_lib.dsv'
+[209.824s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/hook/ld_library_path_lib.sh'
+[209.826s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver/bin'
+[209.826s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver/lib/pkgconfig/coin_d4_driver.pc'
+[209.827s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver/lib/python3.10/site-packages'
+[209.828s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver/bin'
+[209.830s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/package.ps1'
+[209.833s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/package.dsv'
+[209.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/package.sh'
+[209.837s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/package.bash'
+[209.839s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/package.zsh'
+[209.840s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/coin_d4_driver/share/colcon-core/packages/coin_d4_driver)
+[209.843s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(coin_d4_driver)
+[209.843s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver' for CMake module files
+[209.846s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver' for CMake config files
+[209.848s] Level 1:colcon.colcon_core.shell:create_environment_hook('coin_d4_driver', 'cmake_prefix_path')
+[209.849s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/hook/cmake_prefix_path.ps1'
+[209.851s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/hook/cmake_prefix_path.dsv'
+[209.853s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/hook/cmake_prefix_path.sh'
+[209.855s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver/lib'
+[209.856s] Level 1:colcon.colcon_core.shell:create_environment_hook('coin_d4_driver', 'ld_library_path_lib')
+[209.857s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/hook/ld_library_path_lib.ps1'
+[209.859s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/hook/ld_library_path_lib.dsv'
+[209.861s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/hook/ld_library_path_lib.sh'
+[209.862s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver/bin'
+[209.863s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver/lib/pkgconfig/coin_d4_driver.pc'
+[209.864s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver/lib/python3.10/site-packages'
+[209.865s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/coin_d4_driver/bin'
+[209.866s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/package.ps1'
+[209.869s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/package.dsv'
+[209.871s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/package.sh'
+[209.874s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/package.bash'
+[209.876s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/coin_d4_driver/share/coin_d4_driver/package.zsh'
+[209.878s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/coin_d4_driver/share/colcon-core/packages/coin_d4_driver)
+[209.879s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/team3/turtlebot3_ws/src/ld08_driver' with build type 'ament_cmake'
+[209.879s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/team3/turtlebot3_ws/src/ld08_driver'
+[209.880s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[209.881s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[209.911s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/ld08_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/ld08_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/ld08_driver
+[215.105s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/ld08_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/ld08_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/ld08_driver
+[215.113s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/ld08_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/ld08_driver -- -j4 -l4
+[239.319s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/ld08_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/ld08_driver -- -j4 -l4
+[239.328s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/ld08_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/ld08_driver
+[239.932s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ld08_driver)
+[239.934s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver' for CMake module files
+[239.935s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/ld08_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/ld08_driver
+[239.938s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver' for CMake config files
+[239.940s] Level 1:colcon.colcon_core.shell:create_environment_hook('ld08_driver', 'cmake_prefix_path')
+[239.941s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/hook/cmake_prefix_path.ps1'
+[239.943s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/hook/cmake_prefix_path.dsv'
+[239.945s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/hook/cmake_prefix_path.sh'
+[239.948s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver/lib'
+[239.948s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver/bin'
+[239.949s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver/lib/pkgconfig/ld08_driver.pc'
+[239.949s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver/lib/python3.10/site-packages'
+[239.951s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver/bin'
+[239.952s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/package.ps1'
+[239.954s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/package.dsv'
+[239.956s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/package.sh'
+[239.958s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/package.bash'
+[239.960s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/package.zsh'
+[239.961s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/ld08_driver/share/colcon-core/packages/ld08_driver)
+[239.963s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ld08_driver)
+[239.964s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver' for CMake module files
+[239.967s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver' for CMake config files
+[239.969s] Level 1:colcon.colcon_core.shell:create_environment_hook('ld08_driver', 'cmake_prefix_path')
+[239.969s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/hook/cmake_prefix_path.ps1'
+[239.971s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/hook/cmake_prefix_path.dsv'
+[239.973s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/hook/cmake_prefix_path.sh'
+[239.975s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver/lib'
+[239.976s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver/bin'
+[239.976s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver/lib/pkgconfig/ld08_driver.pc'
+[239.977s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver/lib/python3.10/site-packages'
+[239.979s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/ld08_driver/bin'
+[239.980s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/package.ps1'
+[239.982s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/package.dsv'
+[239.985s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/package.sh'
+[239.987s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/package.bash'
+[239.989s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/package.zsh'
+[239.991s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/ld08_driver/share/colcon-core/packages/ld08_driver)
+[239.992s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3' with build type 'ament_cmake'
+[239.993s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3'
+[239.994s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[239.994s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[240.045s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_bringup:/home/team3/turtlebot3_ws/install/turtlebot3_teleop:/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_example:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_bringup:/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble PYTHONPATH=/home/team3/turtlebot3_ws/build/turtlebot3_teleop:/home/team3/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/team3/turtlebot3_ws/build/turtlebot3_example:/home/team3/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/turtlebot3
+[242.925s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3' returned '0': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_bringup:/home/team3/turtlebot3_ws/install/turtlebot3_teleop:/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_example:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_bringup:/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble PYTHONPATH=/home/team3/turtlebot3_ws/build/turtlebot3_teleop:/home/team3/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/team3/turtlebot3_ws/build/turtlebot3_example:/home/team3/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/turtlebot3
+[242.932s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_bringup:/home/team3/turtlebot3_ws/install/turtlebot3_teleop:/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_example:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_bringup:/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble PYTHONPATH=/home/team3/turtlebot3_ws/build/turtlebot3_teleop:/home/team3/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/team3/turtlebot3_ws/build/turtlebot3_example:/home/team3/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/turtlebot3 -- -j4 -l4
+[243.068s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3' returned '0': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_bringup:/home/team3/turtlebot3_ws/install/turtlebot3_teleop:/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_example:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_bringup:/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble PYTHONPATH=/home/team3/turtlebot3_ws/build/turtlebot3_teleop:/home/team3/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/team3/turtlebot3_ws/build/turtlebot3_example:/home/team3/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/turtlebot3 -- -j4 -l4
+[243.079s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_bringup:/home/team3/turtlebot3_ws/install/turtlebot3_teleop:/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_example:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_bringup:/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble PYTHONPATH=/home/team3/turtlebot3_ws/build/turtlebot3_teleop:/home/team3/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/team3/turtlebot3_ws/build/turtlebot3_example:/home/team3/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/turtlebot3
+[243.560s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot3)
+[243.561s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3' for CMake module files
+[243.562s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3' returned '0': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_bringup:/home/team3/turtlebot3_ws/install/turtlebot3_teleop:/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_example:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_bringup:/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble PYTHONPATH=/home/team3/turtlebot3_ws/build/turtlebot3_teleop:/home/team3/turtlebot3_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/team3/turtlebot3_ws/build/turtlebot3_example:/home/team3/turtlebot3_ws/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/turtlebot3
+[243.564s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3' for CMake config files
+[243.565s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3', 'cmake_prefix_path')
+[243.566s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/hook/cmake_prefix_path.ps1'
+[243.568s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/hook/cmake_prefix_path.dsv'
+[243.570s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/hook/cmake_prefix_path.sh'
+[243.573s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3/bin'
+[243.573s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3/lib/pkgconfig/turtlebot3.pc'
+[243.575s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3/lib/python3.10/site-packages'
+[243.576s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3/bin'
+[243.578s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/package.ps1'
+[243.581s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/package.dsv'
+[243.582s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/package.sh'
+[243.584s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/package.bash'
+[243.586s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/package.zsh'
+[243.587s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/turtlebot3/share/colcon-core/packages/turtlebot3)
+[243.589s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtlebot3)
+[243.590s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3' for CMake module files
+[243.593s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3' for CMake config files
+[243.594s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtlebot3', 'cmake_prefix_path')
+[243.595s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/hook/cmake_prefix_path.ps1'
+[243.597s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/hook/cmake_prefix_path.dsv'
+[243.598s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/hook/cmake_prefix_path.sh'
+[243.601s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3/bin'
+[243.601s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3/lib/pkgconfig/turtlebot3.pc'
+[243.602s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3/lib/python3.10/site-packages'
+[243.603s] Level 1:colcon.colcon_core.environment:checking '/home/team3/turtlebot3_ws/install/turtlebot3/bin'
+[243.604s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/package.ps1'
+[243.607s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/package.dsv'
+[243.609s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/package.sh'
+[243.611s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/package.bash'
+[243.614s] INFO:colcon.colcon_core.shell:Creating package script '/home/team3/turtlebot3_ws/install/turtlebot3/share/turtlebot3/package.zsh'
+[243.615s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/team3/turtlebot3_ws/install/turtlebot3/share/colcon-core/packages/turtlebot3)
+[243.617s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[243.618s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[243.618s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[243.619s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[243.621s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[243.622s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/team3/turtlebot3_ws/install/local_setup.ps1'
+[243.629s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/team3/turtlebot3_ws/install/_local_setup_util_ps1.py'
+[243.637s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/team3/turtlebot3_ws/install/setup.ps1'
+[243.644s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/team3/turtlebot3_ws/install/local_setup.sh'
+[243.648s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/team3/turtlebot3_ws/install/_local_setup_util_sh.py'
+[243.650s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/team3/turtlebot3_ws/install/setup.sh'
+[243.655s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/team3/turtlebot3_ws/install/local_setup.bash'
+[243.658s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/team3/turtlebot3_ws/install/setup.bash'
+[243.662s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/team3/turtlebot3_ws/install/local_setup.zsh'
+[243.665s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/team3/turtlebot3_ws/install/setup.zsh'

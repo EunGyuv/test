@@ -1,0 +1,53 @@
+[0.045s] Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_bringup': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/turtlebot3_bringup
+[0.738s] -- The C compiler identification is GNU 11.4.0
+[0.998s] -- The CXX compiler identification is GNU 11.4.0
+[1.041s] -- Detecting C compiler ABI info
+[1.365s] -- Detecting C compiler ABI info - done
+[1.390s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.394s] -- Detecting C compile features
+[1.396s] -- Detecting C compile features - done
+[1.410s] -- Detecting CXX compiler ABI info
+[1.853s] -- Detecting CXX compiler ABI info - done
+[1.878s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.879s] -- Detecting CXX compile features
+[1.881s] -- Detecting CXX compile features - done
+[1.908s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.620s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.004s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.625s] -- Configuring done
+[3.643s] -- Generating done
+[3.650s] -- Build files have been written to: /home/team3/turtlebot3_ws/build/turtlebot3_bringup
+[3.667s] Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_bringup' returned '0': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/turtlebot3/turtlebot3_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/turtlebot3_bringup
+[3.676s] Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_bringup': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/turtlebot3_bringup -- -j4 -l4
+[3.811s] Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_bringup' returned '0': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/turtlebot3_bringup -- -j4 -l4
+[3.819s] Invoking command in '/home/team3/turtlebot3_ws/build/turtlebot3_bringup': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/turtlebot3_bringup
+[3.843s] -- Install configuration: ""
+[3.844s] -- Execute custom install script
+[3.851s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/launch/camera.launch.py
+[3.882s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/launch/robot.launch.py
+[3.911s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/launch/rviz2.launch.py
+[3.940s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/launch/turtlebot3_state_publisher.launch.py
+[3.974s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/param/burger.yaml
+[4.007s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/param/humble/burger.yaml
+[4.036s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/param/humble/waffle.yaml
+[4.066s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/param/humble/waffle_pi.yaml
+[4.096s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/param/waffle.yaml
+[4.126s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/param/waffle_pi.yaml
+[4.159s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/script/99-turtlebot3-cdc.rules
+[4.192s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/script/create_udev_rules
+[4.223s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/ament_index/resource_index/package_run_dependencies/turtlebot3_bringup
+[4.253s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/ament_index/resource_index/parent_prefix_path/turtlebot3_bringup
+[4.283s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/environment/ament_prefix_path.sh
+[4.312s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/environment/ament_prefix_path.dsv
+[4.343s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/environment/path.sh
+[4.372s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/environment/path.dsv
+[4.404s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/local_setup.bash
+[4.434s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/local_setup.sh
+[4.464s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/local_setup.zsh
+[4.494s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/local_setup.dsv
+[4.524s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/package.dsv
+[4.554s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/ament_index/resource_index/packages/turtlebot3_bringup
+[4.585s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/cmake/turtlebot3_bringupConfig.cmake
+[4.614s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/cmake/turtlebot3_bringupConfig-version.cmake
+[4.644s] -- Symlinking: /home/team3/turtlebot3_ws/install/turtlebot3_bringup/share/turtlebot3_bringup/package.xml
+[4.680s] Invoked command in '/home/team3/turtlebot3_ws/build/turtlebot3_bringup' returned '0': AMENT_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/team3/turtlebot3_ws/install/turtlebot3_node:/home/team3/turtlebot3_ws/install/turtlebot3_description:/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/turtlebot3_bringup

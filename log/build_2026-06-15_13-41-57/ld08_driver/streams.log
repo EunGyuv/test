@@ -1,0 +1,70 @@
+[0.027s] Invoking command in '/home/team3/turtlebot3_ws/build/ld08_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/ld08_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/ld08_driver
+[0.297s] -- The C compiler identification is GNU 11.4.0
+[0.537s] -- The CXX compiler identification is GNU 11.4.0
+[0.566s] -- Detecting C compiler ABI info
+[0.858s] -- Detecting C compiler ABI info - done
+[0.884s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.885s] -- Detecting C compile features
+[0.886s] -- Detecting C compile features - done
+[0.897s] -- Detecting CXX compiler ABI info
+[1.218s] -- Detecting CXX compiler ABI info - done
+[1.246s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.247s] -- Detecting CXX compile features
+[1.248s] -- Detecting CXX compile features - done
+[1.268s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.920s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.183s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.366s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[2.596s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.627s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.671s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.730s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.809s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.028s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.043s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.434s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[3.543s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.724s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.774s] -- Looking for pthread.h
+[4.080s] -- Looking for pthread.h - found
+[4.083s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.395s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[4.400s] -- Found Threads: TRUE  
+[4.619s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[4.810s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system 
+[5.114s] -- Configuring done
+[5.176s] -- Generating done
+[5.190s] -- Build files have been written to: /home/team3/turtlebot3_ws/build/ld08_driver
+[5.221s] Invoked command in '/home/team3/turtlebot3_ws/build/ld08_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/team3/turtlebot3_ws/src/ld08_driver -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/team3/turtlebot3_ws/install/ld08_driver
+[5.228s] Invoking command in '/home/team3/turtlebot3_ws/build/ld08_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/ld08_driver -- -j4 -l4
+[5.425s] [ 16%] [32mBuilding CXX object CMakeFiles/ld08_driver.dir/src/cmd_interface_linux.cpp.o[0m
+[5.427s] [ 33%] [32mBuilding CXX object CMakeFiles/ld08_driver.dir/src/lipkg.cpp.o[0m
+[5.429s] [ 50%] [32mBuilding CXX object CMakeFiles/ld08_driver.dir/src/main.cpp.o[0m
+[5.433s] [ 66%] [32mBuilding CXX object CMakeFiles/ld08_driver.dir/src/slbf.cpp.o[0m
+[9.416s] [ 83%] [32mBuilding CXX object CMakeFiles/ld08_driver.dir/src/transform.cpp.o[0m
+[28.369s] [100%] [32m[1mLinking CXX executable ld08_driver[0m
+[29.397s] [100%] Built target ld08_driver
+[29.435s] Invoked command in '/home/team3/turtlebot3_ws/build/ld08_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/team3/turtlebot3_ws/build/ld08_driver -- -j4 -l4
+[29.443s] Invoking command in '/home/team3/turtlebot3_ws/build/ld08_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/ld08_driver
+[29.468s] -- Install configuration: ""
+[29.470s] -- Execute custom install script
+[29.476s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/launch/ld08.launch.py
+[29.508s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/lib/ld08_driver/ld08_driver
+[29.537s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ament_index/resource_index/package_run_dependencies/ld08_driver
+[29.567s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ament_index/resource_index/parent_prefix_path/ld08_driver
+[29.597s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/environment/ament_prefix_path.sh
+[29.627s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/environment/ament_prefix_path.dsv
+[29.657s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/environment/path.sh
+[29.685s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/environment/path.dsv
+[29.714s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/local_setup.bash
+[29.743s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/local_setup.sh
+[29.776s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/local_setup.zsh
+[29.805s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/local_setup.dsv
+[29.837s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/package.dsv
+[29.867s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ament_index/resource_index/packages/ld08_driver
+[29.897s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[29.927s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/cmake/ament_cmake_export_include_directories-extras.cmake
+[29.956s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/cmake/ld08_driverConfig.cmake
+[29.985s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/cmake/ld08_driverConfig-version.cmake
+[30.016s] -- Symlinking: /home/team3/turtlebot3_ws/install/ld08_driver/share/ld08_driver/package.xml
+[30.051s] Invoked command in '/home/team3/turtlebot3_ws/build/ld08_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/team3/turtlebot3_ws/build/ld08_driver
