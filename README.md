@@ -58,7 +58,7 @@ INSERT INTO users (username, password_hash, role)
 VALUES ('admin', '해시값', 'admin');
 ```
 
-> `해시값`에는 위 명령어에서 출력된 전체 해시값을 입력합니다.
+> `해시값`에는 script: 부터 끝까지 입력합니다.
 
 ### ⑤ Python 라이브러리 설치
 
