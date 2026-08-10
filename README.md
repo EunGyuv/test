@@ -106,9 +106,3 @@ colcon build --packages-select dashboard my_patrol
 source install/setup.bash
 ros2 run dashboard dashboard_server
 ```
-
-웹 브라우저에서 접속합니다.
-
-```text
-http://localhost:5000
-```
