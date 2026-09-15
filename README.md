@@ -25,19 +25,6 @@ src/my_patrol/my_patrol/arduino_bridge.py
 ros2 run my_patrol buzzer_bridge
 ```
 
-## 실행 파라미터
-
-```
-serial_port  (기본값: /dev/ttyACM1)
-baud_rate    (기본값: 9600)
-```
-
-다른 포트로 실행할 경우:
-
-```
-ros2 run my_patrol buzzer_bridge --ros-args -p serial_port:=/dev/ttyACM0 -p baud_rate:=9600
-```
-
 ## ROS 통신
 
 구독 토픽:
@@ -64,8 +51,6 @@ ros2 topic pub -1 /buzzer_off std_msgs/String "data: 'off'"
 '1' → 부저 ON
 '0' → 부저 OFF
 ```
-
-JSON이나 구조체 없이 문자 1바이트만 쓰는 이유는, USB 시리얼의 대역폭·지연을 최소화하기 위해서입니다. 아두이노 스케치는 이 문자를 `Serial.read()`로 받아 LED·부저 상태를 전환합니다.
 
 ## 동작 로직 — 중복 트리거 방지
 
@@ -117,7 +102,7 @@ _write(cmd)
 → 실패 시 에러 로그만 남기고 계속 동작
 ```
 
-## 알려진 제한 사항
+## 제한 사항
 
 - `serial_port` 기본값(`/dev/ttyACM1`)이 하드코딩되어 있어, 환경에 따라 실제 포트와 다를 수 있습니다. 실행 전 `ls /dev/ttyACM*`로 확인이 필요합니다.
 - 시리얼 쓰기(write)만 있고 읽기(read)는 없어, 아두이노로부터 상태를 되돌려받지 않습니다. 아두이노가 명령을 실제로 처리했는지는 이 노드만으로는 확인할 수 없습니다.
